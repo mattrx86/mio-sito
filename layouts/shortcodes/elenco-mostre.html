@@ -1,0 +1,9 @@
+{{- /* Elenco di mostre e concorsi da data/mostre.yaml.
+       Uso nel contenuto: {{< elenco-mostre >}}
+       Le stesse voci diventano dati strutturati in head.html (front matter "mostre: true"). */ -}}
+<ul class="elenco elenco-eventi">
+{{- range site.Data.mostre }}
+<li id="{{ .id }}"><span>{{ .anno }}</span> {{ .titolo }}
+<span class="elenco-nota">{{ with .esito }}<code>{{ . }}</code> · {{ end }}{{ .nota | safeHTML }}</span></li>
+{{- end }}
+</ul>

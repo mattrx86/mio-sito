@@ -12,15 +12,15 @@ Dipingo dal 1999. Quell'anno, a tredici anni, ho ricevuto una borsa di studio al
 
 Ho cominciato con caricature e fumetti, guardando soprattutto a Benito Jacovitti e Charles M. Schulz. Poi sono passato alla pittura, con Van Gogh e Carlo Sartori come riferimenti. Ho lavorato soprattutto a olio su tela, in parte con l'acrilico e, negli ultimi anni, con tecniche miste.
 
-Il periodo più intenso è stato tra il 2002 e il 2007, con le prime mostre — tra cui la personale «Esercizi di Pittura», al [Centro Studi Judicaria](https://www.judicaria.it/mostra/opere-di-riccadonna-mattia/) di Tione dal 25 al 31 agosto 2003, con una recensione critica di Alessandro Togni — e alcuni articoli sui giornali locali. In seguito università, lavoro e famiglia hanno avuto la precedenza: per alcuni anni ho dipinto poco e mi sono dedicato alla fotografia.
+Il periodo più intenso è stato tra il 2002 e il 2007. Ho tenuto due mostre personali: «Esercizi di Pittura», al [Centro Studi Judicaria](https://www.judicaria.it/mostra/opere-di-riccadonna-mattia/) di Tione dal 25 al 31 agosto 2003, con una recensione critica di Alessandro Togni, e «Riflessi del tempo», nella sala mostre del municipio di Bondo nell'agosto 2004. Negli stessi anni ho partecipato a diversi concorsi d'arte figurativa — a Ragoli, a Larzana, al concorso «Vivi la montagna» del 110° Congresso SAT, dove la giuria ha segnalato la mia opera, e a Fraveggio — e alcuni giornali locali hanno scritto delle mie mostre. Nel 2009 ho esposto alla collettiva «EsteriorArte» a Comano Terme, con altri 26 artisti delle Giudicarie Esteriori. In seguito università, lavoro e famiglia hanno avuto la precedenza: per alcuni anni ho dipinto poco e mi sono dedicato alla fotografia.
 
 Oggi dipingo con più libertà di un tempo e lavoro soprattutto sul colore. In oltre venticinque anni ho realizzato circa 70–80 tele: alcune le ho conservate, altre sono state vendute, qualcuna è andata persa.
 
 ## in numeri {.sezione}
 
 - opere realizzate: circa 70–80, dal 1999
-- [mostre e concorsi](/mostre-e-concorsi/): 5, tra personali, collettive e concorsi
-- [articoli di giornale](/rassegna-stampa/): 4–5 su testate trentine, dal 1999 al 2005
+- [mostre e concorsi](/mostre-e-concorsi/): 11, tra cui 2 personali, dal 1999 al 2025
+- [articoli di giornale](/rassegna-stampa/): almeno 5 tra giornali e riviste trentine, dal 1999 al 2009
 - anni di pittura: più di venticinque
 {.elenco}
 
