@@ -8,7 +8,7 @@ hideDate: true
 # BOZZA: da pubblicare dopo (1) la scansione della pagina e (2) il consenso dell'autrice.
 # Per pubblicare: aggiungi l'immagine qui sotto, eventualmente il testo, e metti draft: false.
 draft: true
-description: "Una poesia in dialetto trentino dedicata a Mattia Riccadonna dalla signora Bruna: i colori, la natura e «el cadenac del porton» visto in mostra."
+description: "Una poesia in dialetto trentino dedicata a Mattia Riccadonna da Bruna: i colori, la natura e «el cadenac del porton» visto in mostra."
 tags: ["poesia", "dialetto", "trentino"]
 ---
 
@@ -18,7 +18,7 @@ tags: ["poesia", "dialetto", "trentino"]
 
 Tra i fogli conservati in archivio c'è una poesia che mi è stata dedicata, scritta in dialetto trentino e firmata **Bruna**: *«Per en pitor l'amor del color»*, per un pittore l'amore del colore.
 
-Parla delle mani che mescolano colori e fantasia, di un visitatore curioso fermo davanti al *«Cadenac del porton»* — il catenaccio del portone, lo stesso soggetto di [catenaccio a Villa Banale](/archivio/catenaccio-a-villa-banale/) — e si chiude con un augurio di buona fortuna e l'invito a continuare a dipingere i colori della nostra terra.
+Parla delle mani che mescolano colori e fantasia, di un visitatore curioso fermo davanti al *«Cadenac del porton»* — il catenaccio del portone, un soggetto che ho dipinto anche in [catenaccio a Villa Banale](/archivio/catenaccio-a-villa-banale/) — e si chiude con un augurio di buona fortuna e l'invito a continuare a dipingere i colori della nostra terra.
 
 <!-- testo della poesia: da trascrivere qui, se l'autrice è d'accordo -->
 

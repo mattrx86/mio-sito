@@ -15,8 +15,8 @@ description: "Articolo del 2/9/2009 sulla collettiva «EsteriorArte» all'antica
 
 ---
 
-Estate 2009. All'**antica fonte delle Terme di Comano** si è tenuta **«EsteriorArte»**, una mostra di arte figurativa voluta dalla biblioteca di valle di Ponte Arche e aperta fino al 5 settembre. Riuniva **27 artisti** che vivono e lavorano nelle Giudicarie Esteriori o vi sono legati, con storie e formazioni molto diverse: alcuni affermati anche fuori regione, altri più giovani.
+Estate 2009. All'**antica fonte delle Terme di Comano** si è tenuta **«EsteriorArte»**, una mostra di arte figurativa voluta dalla biblioteca di valle di Ponte Arche e aperta fino al 5 settembre. Riuniva **27 artisti** che vivono e lavorano nelle Giudicarie Esteriori o vi sono legati, con storie e formazioni molto diverse, alcuni affermati anche fuori regione.
 
-L'articolo ricorda che l'introduzione al catalogo era firmata dal critico **Mario Cossali** e che l'idea degli organizzatori era farne una «biennale delle Esteriori». Tra i nomi in mostra, accanto al mio, c'erano **Carlo Sartori**, **Gianluigi Rocca** e **Piero Devilli**: proprio i pittori a cui avevo dedicato alcuni dei miei primi omaggi, come [tenacia trentina](/archivio/tenacia-trentina/) e [antiche geometrie](/archivio/antiche-geometrie/).
+L'articolo ricorda che l'introduzione al catalogo era firmata dal critico **Mario Cossali** e che l'idea degli organizzatori era farne una «biennale delle Esteriori». Tra i nomi in mostra, accanto al mio, c'erano **Carlo Sartori**, **Gianluigi Rocca** e **Piero Devilli**: gli stessi pittori che Alessandro Togni, nel 2003, aveva indicato come miei riferimenti. A Sartori e Rocca sono dedicati alcuni dei miei primi omaggi, come [tenacia trentina](/archivio/tenacia-trentina/) e [antiche geometrie](/archivio/antiche-geometrie/).
 
 Tutte le esposizioni sono nella pagina [mostre e concorsi](/mostre-e-concorsi/#esteriorarte-2009).

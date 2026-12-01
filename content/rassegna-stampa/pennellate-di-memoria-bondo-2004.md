@@ -16,7 +16,7 @@ description: "L'Adige sulla seconda mostra personale di Mattia Riccadonna, «Rif
 
 ---
 
-Agosto 2004. Avevo appena compiuto diciotto anni ed ero alla mia **seconda mostra personale**, un anno dopo quella di Tione. La mostra si intitolava **«Riflessi del tempo»**, con il sottotitolo **«Esercizi di pittura»**, e si è tenuta nella sala mostre del municipio di Bondo, di fronte al monumento ai caduti, dal 21 al 29 agosto 2004.
+Agosto 2004. Avevo appena compiuto diciotto anni ed ero alla mia **seconda mostra personale**, un anno dopo quella di Tione. La mostra si intitolava **«Riflessi del tempo»**, con il sottotitolo **«Esercizi di pittura»**, e si è tenuta nella sala mostre del municipio di Bondo, di fronte al monumento ai caduti, dal 21 al 29 agosto 2004 secondo il manifesto (l'articolo indica invece la chiusura al 31 agosto).
 
 L'articolo, nella pagina *Giudicarie e Rendena* de **l'Adige**, riprende il giudizio del critico giudicariese **Alessandro Togni**, che già aveva presentato la [mostra del 2003](/rassegna-stampa/centro-studi-judicaria/): una pittura di chiara origine figurativa, legata alla terra delle Giudicarie. Il cronista si sofferma soprattutto sui primissimi piani di oggetti e attrezzi della tradizione contadina, dipinti con grande attenzione al dettaglio, e chiude parlando di un ragazzo che ha scelto «la strada della memoria».
 
