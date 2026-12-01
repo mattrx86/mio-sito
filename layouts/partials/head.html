@@ -300,6 +300,19 @@
           {{- $page = merge $page (dict "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len .) "itemListElement" .)) -}}
         {{- end -}}
       {{- end -}}
+      {{- /* Pagina mostre: ogni voce di data/mostre.yaml diventa un evento */ -}}
+      {{- if .Params.mostre -}}
+        {{- $eventi := slice -}}
+        {{- range $i, $m := site.Data.mostre -}}
+          {{- $tipo := cond (in (slice "personale" "collettiva" "esposizione") $m.tipo) "ExhibitionEvent" "Event" -}}
+          {{- $luogo := dict "@type" "Place" "name" ($m.sede | default $m.citta) "address" (dict "@type" "PostalAddress" "addressLocality" $m.citta "addressRegion" "Trentino" "addressCountry" "IT") -}}
+          {{- $ev := dict "@type" $tipo "@id" (printf "%s#%s" $.Permalink $m.id) "name" (replace (replace $m.titolo "«" "") "»" "") "startDate" (string $m.inizio) "location" $luogo "performer" $personRef "url" (printf "%s#%s" $.Permalink $m.id) "eventStatus" "https://schema.org/EventScheduled" "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode" -}}
+          {{- with $m.fine -}}{{- $ev = merge $ev (dict "endDate" (string .)) -}}{{- end -}}
+          {{- with $m.nota -}}{{- $ev = merge $ev (dict "description" (index (split (plainify . | htmlUnescape) " · ") 0)) -}}{{- end -}}
+          {{- $eventi = $eventi | append (dict "@type" "ListItem" "position" (add $i 1) "item" $ev) -}}
+        {{- end -}}
+        {{- $page = merge $page (dict "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $eventi) "itemListElement" $eventi)) -}}
+      {{- end -}}
       {{- $graph = $graph | append $page -}}
     {{- end -}}
 

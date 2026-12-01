@@ -1,0 +1,121 @@
+# Mostre, concorsi ed esposizioni di Mattia Riccadonna.
+#
+# Questo file alimenta DUE cose:
+#   1. l'elenco visibile nella pagina /mostre-e-concorsi/ (shortcode "elenco-mostre")
+#   2. i dati strutturati per Google e le AI (ExhibitionEvent/Event in head.html)
+#
+# Ordine: dal più recente al più vecchio. Per aggiungere una voce, copia un blocco.
+#
+# Campi:
+#   id      ancora della voce (/mostre-e-concorsi/#id) — solo minuscole e trattini
+#   anno    anno mostrato a sinistra
+#   titolo  nome della mostra o del concorso
+#   tipo    personale | collettiva | concorso | esposizione
+#   inizio  data di inizio (AAAA-MM-GG; se ignota: AAAA-MM o AAAA)
+#   fine    data di fine (facoltativa)
+#   sede    luogo preciso (sala, edificio)
+#   citta   località, usata anche nei dati strutturati
+#   esito   riconoscimento (facoltativo), mostrato evidenziato
+#   nota    testo sotto il titolo; ammesso HTML semplice per i link
+
+- id: "mercatini-rango-2025"
+  anno: 2025
+  titolo: "Mercatini di Natale di Rango"
+  tipo: "esposizione"
+  inizio: "2025"
+  sede: "Mercatini di Natale"
+  citta: "Rango (Bleggio Superiore)"
+  nota: 'esposta <a href="/taccuino/tre-arche-una-storia/">tre arche, una storia</a>, con Tommaso Pohl — corten, legno e metallo, 250 × 150 cm'
+
+- id: "premio-rango-2025"
+  anno: 2025
+  titolo: "Premio d'Arte Giulio Riccadonna, Rango"
+  tipo: "concorso"
+  inizio: "2025-07-26"
+  citta: "Rango (Bleggio Superiore)"
+  nota: '26 luglio 2025, Rango (Bleggio Superiore) — in concorso <a href="/dipinti-recenti/chiaro-di-luna/">chiaro di luna</a> (olio su tela, 30 × 50 cm) e <a href="/dipinti-recenti/risveglio-alpino/">risveglio alpino</a> (olio su tela, 40 × 70 cm)'
+
+- id: "premio-rango-2024"
+  anno: 2024
+  titolo: "Premio d'Arte Giulio Riccadonna, Rango"
+  tipo: "concorso"
+  inizio: "2024-07-30"
+  citta: "Rango (Bleggio Superiore)"
+  esito: "secondo posto"
+  nota: '30 luglio 2024, Rango (Bleggio Superiore) — con <a href="/dipinti-recenti/luce-mattutina/">luce mattutina</a> (olio su tela, 24 × 30 cm)'
+
+- id: "esteriorarte-2009"
+  anno: 2009
+  titolo: "«EsteriorArte», mostra collettiva, Comano Terme"
+  tipo: "collettiva"
+  inizio: "2009"
+  fine: "2009-09-05"
+  sede: "antica fonte delle Terme di Comano"
+  citta: "Comano Terme"
+  nota: 'antica fonte delle Terme di Comano, fino al 5 settembre 2009 — mostra di arte figurativa voluta dalla biblioteca di valle di Ponte Arche: 27 artisti legati alle Giudicarie Esteriori, tra cui Carlo Sartori, Gianluigi Rocca e Piero Devilli; catalogo con introduzione del critico Mario Cossali · articolo: <a href="/rassegna-stampa/esteriorarte-comano-2009/">settembre 2009</a>'
+
+- id: "mondo-rurale-fraveggio-2005"
+  anno: 2005
+  titolo: "Concorso di pittura e acquerello «Mondo rurale», Fraveggio"
+  tipo: "concorso"
+  inizio: "2005-05-28"
+  fine: "2005-06-05"
+  sede: "Sagra dei Portoni"
+  citta: "Fraveggio di Vezzano (Valle dei Laghi)"
+  nota: '28 maggio – 5 giugno 2005, Fraveggio di Vezzano (Valle dei Laghi) — nell''ambito della Sagra dei Portoni del Gruppo Sportivo Fraveggio · attestato di partecipazione'
+
+- id: "vivi-la-montagna-sat-2004"
+  anno: 2004
+  titolo: "Concorso di pittura «Vivi la montagna», 110° Congresso SAT"
+  tipo: "concorso"
+  inizio: "2004-09-25"
+  fine: "2004-10-03"
+  sede: "110° Congresso della Società degli Alpinisti Tridentini"
+  citta: "Val Rendena"
+  esito: "autore segnalato"
+  nota: 'settembre–ottobre 2004, Val Rendena — organizzato da SAT Carè Alto e SAT Val Genova per il 110° Congresso SAT di Vigo-Darè; segnalato dalla giuria, di cui faceva parte il pittore Paolo Dalponte, «per l''incisività efficace dell''immagine» · premiazione a Darè il 23 ottobre 2004'
+
+- id: "riflessi-del-tempo-bondo-2004"
+  anno: 2004
+  titolo: "«Riflessi del tempo – esercizi di pittura», mostra personale, Bondo"
+  tipo: "personale"
+  inizio: "2004-08-21"
+  fine: "2004-08-29"
+  sede: "sala mostre del municipio di Bondo"
+  citta: "Bondo (Sella Giudicarie)"
+  nota: '21–29 agosto 2004, sala mostre del municipio di Bondo — seconda mostra personale, a diciotto anni, con testo critico di Alessandro Togni · articolo: <a href="/rassegna-stampa/pennellate-di-memoria-bondo-2004/">l''Adige</a>'
+
+- id: "montagne-dipinte-larzana-2004"
+  anno: 2004
+  titolo: "«Montagne dipinge Montagne dipinte», VI edizione, Larzana"
+  tipo: "concorso"
+  inizio: "2004-08-22"
+  citta: "Larzana (Montagne)"
+  nota: '22 agosto 2004, Larzana — concorso d''arte figurativa della Pro Loco Montagne · attestato di partecipazione'
+
+- id: "esercizi-di-pittura-2003"
+  anno: 2003
+  titolo: "«Esercizi di pittura», mostra personale, Tione di Trento"
+  tipo: "personale"
+  inizio: "2003-08-25"
+  fine: "2003-08-31"
+  sede: "sale del Centro Studi Judicaria"
+  citta: "Tione di Trento"
+  nota: '25–31 agosto 2003, sale del Centro Studi Judicaria — prima mostra personale: i primi lavori e la produzione di quegli anni, compresi gli omaggi a Carlo Sartori e Gianluigi Rocca · articoli: <a href="/rassegna-stampa/riccadonna-da-oggi-in-mostra/">Trentino</a>, <a href="/rassegna-stampa/centro-studi-judicaria/">Judicaria</a>'
+
+- id: "ragoli-in-colore-2003"
+  anno: 2003
+  titolo: "«Ragoli in… colore», 2ª edizione, Ragoli"
+  tipo: "concorso"
+  inizio: "2003-07-27"
+  citta: "Ragoli"
+  nota: '27 luglio 2003, Ragoli — concorso d''arte figurativa del Comune di Ragoli · attestato di partecipazione'
+
+- id: "concorso-segantini-1999"
+  anno: 1999
+  titolo: "1° Concorso Provinciale Giovanni Segantini, Arco"
+  tipo: "concorso"
+  inizio: "1999-12-18"
+  citta: "Arco"
+  esito: "borsa di studio"
+  nota: 'sezione grafica/pittura, a tredici anni · articolo: <a href="/rassegna-stampa/concorso-segantini-i-vincitori/">l''Adige</a>'
